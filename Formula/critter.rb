@@ -1,7 +1,7 @@
 class Critter < Formula
   desc "Local AI coding agent that runs entirely on your own Mac"
   homepage "https://github.com/BananaStems/critter"
-  url "https://raw.githubusercontent.com/BananaStems/critter/v1.0/scripts/critter"
+  url "https://raw.githubusercontent.com/BananaStems/critter/v1.1/scripts/critter"
   sha256 "93d6121c2acf96ac5abf2826e0419e11818f69a2b17c41055c1bef2b411452e0"
 
   depends_on arch: :arm64
