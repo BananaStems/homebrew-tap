@@ -28,13 +28,12 @@ class Critter < Formula
   end
 
   test do
-    (testpath/"critter/models/m").mkpath
-    touch testpath/"critter/models/m/m-00002-of-00002.gguf"
     (testpath/"critter/scripts/launch").write <<~SH
       #!/bin/bash
       echo "opened $1"
     SH
-    chmod 0755, testpath/"critter/scripts/launch"
+    (testpath/"critter/scripts/serve.sh").write "#!/bin/bash\n[ \"$1\" = --check ]\n"
+    chmod 0755, [testpath/"critter/scripts/launch", testpath/"critter/scripts/serve.sh"]
     assert_equal "opened projects/demo\n", shell_output("#{bin}/critter projects/demo")
   end
 end
