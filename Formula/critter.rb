@@ -22,7 +22,7 @@ class Critter < Formula
     <<~EOS
       To set critter up, and to open it from then on, type:
         critter
-      The first time, it downloads the AI model (about 31 GB) into ~/critter
+      The first time, it downloads the AI model that fits your Mac (6 to 31 GB) into ~/critter
       and puts an icon on your Desktop. Later versions arrive inside critter.
     EOS
   end
